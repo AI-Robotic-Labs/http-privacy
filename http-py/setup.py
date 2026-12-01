@@ -11,7 +11,7 @@ setup(
         "google-generativeai==0.8.6",
         "mcp==2.2.0",
         "qwen-agent==0.0.34",
-        "llama-cpp-python==0.3.35",
+        "llama-cpp-python==0.3.38",
         "openai==3.6.0",
         "boto3==1.44.16",
         "xai-sdk==1.21.0"
