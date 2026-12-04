@@ -13,7 +13,7 @@ setup(
         "qwen-agent==0.0.34",
         "llama-cpp-python==0.3.38",
         "openai==3.6.0",
-        "boto3==1.44.17",
+        "boto3==1.44.19",
         "xai-sdk==1.21.0"
     ],
     author="AI & Robotic Labs",  # Fixed: Closed quotation
