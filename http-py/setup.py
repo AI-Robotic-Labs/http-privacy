@@ -12,7 +12,7 @@ setup(
         "mcp==2.3.0",
         "qwen-agent==0.0.34",
         "llama-cpp-python==0.3.38",
-        "openai==3.6.0",
+        "openai==3.65.0",
         "boto3==1.44.17",
         "xai-sdk==1.21.0"
     ],
