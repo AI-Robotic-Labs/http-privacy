@@ -9,7 +9,7 @@ setup(
         "requests==2.34.2",
         "user_agent==0.1.14",
         "google-generativeai==0.8.6",
-        "mcp==2.3.0",
+        "mcp==2.4.1",
         "qwen-agent==0.0.34",
         "llama-cpp-python==0.3.38",
         "openai==3.6.0",
